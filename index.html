@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>E-portfolio</title>
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        /* removed decorative media rounding/shadows per request */
+      }
+
+      html { scroll-behavior: smooth; }
+
+      /* Ensure above-the-fold content is visible by default */
+      .reveal { opacity: 1; transform: translateY(0); }
+
+      .feature {
+        gap: clamp(2rem, 6vw, 4rem);
+      }
+
+      .copy p { max-width: 64ch; }
+
+      /* Cream undertone overlay for all media images */
+      .media { position: relative; overflow: hidden; }
+      .media::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(247, 239, 232, 0.28) 0%, rgba(247, 239, 232, 0.12) 100%);
+        pointer-events: none;
+      }
+    </style>
+  </head>
+  <body class="bg-neutral-50">
+    <!-- Hero: copy left, image right -->
+    <main class="grid min-h-screen md:grid-cols-2">
+      <!-- Left copy panel -->
+      <section class="bg-[#F7EFE8] relative flex items-center">
+        <div class="mx-6 md:mx-16 my-20 max-w-xl reveal transition-all duration-700">
+          <h1
+            class="text-5xl md:text-6xl leading-[1.05] text-neutral-900"
+            style="font-family:'Playfair Display', serif"
+          >
+            Smart Building Resource Monitoring <br />and Local FM Alert System
+          </h1>
+
+          <p
+            class="mt-8 text-lg font-semibold text-neutral-900"
+            style="font-family:'Inter', sans-serif"
+          >
+            IoT solution for sustainable and resilient building management
+          </p>
+
+          <p
+            class="mt-4 text-neutral-700 text-lg"
+            style="font-family:'Inter', sans-serif"
+          >
+            Monitor energy, water and occupancy data in real time, and notify facility managers with actionable alerts.
+          </p>
+
+          <a
+            href="#project_detail"
+            class="mt-8 inline-block rounded-md bg-black px-6 py-3 text-white shadow-sm transition-colors hover:bg-neutral-800"
+            style="font-family:'Inter', sans-serif"
+          >
+            Learn More
+          </a>
+        </div>
+      </section>
+
+      <!-- Right image panel -->
+      <aside class="relative order-first md:order-none reveal transition-all duration-700">
+        <div
+          class="media h-[40vh] md:h-full bg-cover bg-center"
+          style="background-image:url('assets/building.png');"
+        ></div>
+      </aside>
+    </main>
+
+    <!-- Feature 1: image left, copy right -->
+    <section class="feature grid min-h-screen md:grid-cols-2 items-center bg-white" data-reverse="false">
+      <div class="media h-[50vh] md:h-[80vh] bg-cover bg-center" style="background-image:url('assets/electrical.jpg');"></div>
+      <div class="copy mx-6 md:mx-16 my-16 max-w-xl">
+        <!-- <h2 class="text-4xl md:text-5xl text-neutral-900" style="font-family:'Playfair Display', serif">Eco‑friendly</h2> -->
+        <p class="mt-6 text-neutral-700 text-lg" style="font-family:'Inter', sans-serif">
+              Our project introduces a smart monitoring system designed to track and manage critical resource usage such as electricity and water within buildings.
+        </p>
+        <p class="mt-6 text-neutral-700 text-lg" style="font-family:'Inter', sans-serif">
+            The system continuously monitors these resources and detects abnormal conditions such as water leakage, power faults, or unsafe environmental levels.
+        </p>
+        
+      </div>
+    </section>
+
+    <!-- Feature 2: reversed (copy left, image right) -->
+    <section class="feature grid min-h-screen md:grid-cols-2 items-center bg-[#F9F7F4]" data-reverse="true">
+      <div class="copy order-1 md:order-none mx-6 md:mx-16 my-16 max-w-xl">
+        <!-- <h2 class="text-4xl md:text-5xl text-[#7a1c17]" style="font-family:'Playfair Display', serif">Reduced Construction Time & Cost</h2> -->
+        <p class="mt-6 text-neutral-700 text-lg" style="font-family:'Inter', sans-serif">
+          Instead of relying on internet connectivity, the system uses a local FM-based alert mechanism to immediately notify users when an abnormal condition is detected.
+          </p>
+          <p class="mt-6 text-neutral-700 text-lg" style="font-family:'Inter', sans-serif">
+            This ensures fast and reliable alerts even in areas with limited network infrastructure.
+          </p>
+          <p class="mt-6 text-neutral-700 text-lg" style="font-family:'Inter', sans-serif">
+            The monitoring and alerting unit operates using a stable mains-powered supply, making the system simple, reliable, and suitable for continuous indoor operation.
+          </p>
+      </div>
+      <div class="media h-[60vh] md:h-[80vh] bg-cover bg-center" style="background-image:url('assets/fm.jpg');"></div>
+    </section>
+
+    <!-- Feature 3: image left, copy right (building) -->
+    <section class="feature grid min-h-screen md:grid-cols-2 items-center bg-white" data-reverse="false">
+      <div class="media h-[50vh] md:h-[80vh] bg-cover bg-center" style="background-image:url('assets/opbuilding.jpg');"></div>
+      <div class="copy mx-6 md:mx-16 my-16 max-w-xl">
+        <!-- <h2 class="text-4xl md:text-5xl text-neutral-900" style="font-family:'Playfair Display', serif">Durable Interlocking Design</h2> -->
+        <p class="mt-6 text-neutral-700 text-lg" style="font-family:'Inter', sans-serif">
+          This project promotes sustainable resource management, energy efficiency, and rapid response to potential hazards while demonstrating a low-cost and locally deployable solution for institutional environments.
+        </p>
+      </div>
+    </section>
+
+    <!-- Motion One (Framer) + animations for sections -->
+    <script src="https://cdn.jsdelivr.net/npm/@motionone/dom"></script>
+    <script>
+      const { inView, animate } = window.motion;
+
+      // Hero + general reveal on enter
+      inView('.reveal', ({ target }) => {
+        animate(target, { opacity: [0, 1], y: [18, 0], filter: ['blur(4px)', 'blur(0px)'] }, { duration: 0.8, easing: 'ease-out' });
+      }, { margin: '-10% 0px -10% 0px' });
+
+      // Feature pairs: animate text and image once on first entry
+      inView('.feature', (entry) => {
+        const section = entry.target;
+        if (section.dataset.animated === 'true') return;
+        section.dataset.animated = 'true';
+
+        const copy = section.querySelector('.copy');
+        const media = section.querySelector('.media');
+
+        if (copy) {
+          const items = copy.querySelectorAll(':scope > *');
+          let i = 0;
+          items.forEach((el) => {
+            animate(el, { opacity: [0, 1], y: [14, 0], filter: ['blur(4px)', 'blur(0px)'] }, { duration: 0.55, delay: i * 0.12, easing: 'ease-out' });
+            i += 1;
+          });
+        }
+
+        if (media) {
+          animate(media, { opacity: [0, 1], scale: [0.96, 1], y: [10, 0] }, { duration: 0.7, delay: 0.06, easing: 'ease-out' });
+        }
+      }, { margin: '0px 0px -20% 0px' });
+
+      // Subtle parallax on scroll for hero image
+      const heroMedia = document.querySelector('aside');
+      if (heroMedia) {
+        window.addEventListener('scroll', () => {
+          const offset = window.scrollY * 0.04;
+          heroMedia.style.transform = `translateY(${offset}px)`;
+        });
+      }
+    </script>
+  </body>
+</html>
